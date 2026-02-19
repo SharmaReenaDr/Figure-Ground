@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground: #0a0a0a;
+  --background: #f8fafc;
+  --fluid-1: #e0e7ff;
+  --fluid-2: #f0f9ff;
+  --fluid-3: #e0f2fe;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground: #fafafa;
+    --background: #0a0a0a;
+    --fluid-1: #1e1b4b;
+    --fluid-2: #0f172a;
+    --fluid-3: #0c4a6e;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+@keyframes fluid-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.bg-fluid {
+  background: linear-gradient(
+    135deg,
+    var(--fluid-1) 0%,
+    var(--fluid-2) 25%,
+    var(--background) 50%,
+    var(--fluid-3) 75%,
+    var(--fluid-1) 100%
+  );
+  background-size: 400% 400%;
+  animation: fluid-shift 24s ease infinite;
+}

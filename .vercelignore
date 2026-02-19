@@ -1,0 +1,11 @@
+# Local dev and tests
+e2e
+*.spec.ts
+*.test.ts
+scripts
+.env
+.env.local
+.env*.local
+storage
+docker-compose.yml
+Dockerfile

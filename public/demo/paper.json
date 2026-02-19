@@ -1,0 +1,69 @@
+{
+  "version": "1.0",
+  "paper_id": "demo",
+  "metadata": {
+    "title": "The dual benefit of a dominant mutation in Arabidopsis IRON DEFICIENCY TOLERANT1 for iron biofortification and heavy metal phytoremediation",
+    "authors": ["Reena Sharma", "Kuo-Chen Yeh"],
+    "venue": "Plant Biotechnology Journal",
+    "year": 2020,
+    "doi": "10.1111/pbi.13285"
+  },
+  "sections": [
+    {
+      "id": "sec0",
+      "heading": "Introduction",
+      "text_chunks": [{
+        "chunk_id": "sec0-c0",
+        "text": "Micronutrient deficiency causes a significant threat to human health. Fe deficiency is the most prevalent micronutrient deficiency in the world. In this study, to enhance Fe-biofortification and attain phytoremediation of nonessential metals, we targeted the upstream regulation of IRT1 in Arabidopsis. EMS mutagenesis of the P IRT1:Luc reporter line was used to identify novel regulators in the Fe signalling pathway, and the idt1 mutant was identified. Overexpression of this mutated allele in Arabidopsis and tobacco showed the metal tolerance and iron accumulation (Metina) phenotype with constitutive activation of Fe-deficiency response."
+      }]
+    },
+    {
+      "id": "sec1",
+      "heading": "Results",
+      "text_chunks": [{
+        "chunk_id": "sec1-c0",
+        "text": "Screening of 30 500 mutagenized seeds revealed that iron deficiency tolerant1 (idt1) showed constant luminescence (Figure 1a), and there was constitutive IRT1 protein expression in idt1 and idt1-1 (Figure 1b). Elemental analysis showed 2.31 times higher Fe accumulation in mutant seeds than the WT (Figure 1e). The idt1-1 exhibits the Metina phenotype with elevated fresh shoot weight and high chlorophyll content compared with the wild type (Figure 2a–c). Transgenic lines overexpressing IDT1 A320V led to the Metina phenotype in Arabidopsis (Figure 4). Overexpression of IDT1 A320V in tobacco resulted in the Metina phenotype with higher biomass and chlorophyll content under Fe deficiency and excess cadmium (Figure 5a,b)."
+      }]
+    },
+    {
+      "id": "sec2",
+      "heading": "Discussion",
+      "text_chunks": [{
+        "chunk_id": "sec2-c0",
+        "text": "In this study, we report a dominant mutant idt1 with constitutive expression of Fe-deficiency pathway genes enabling Fe homeostasis and leading to high accumulation of Fe in roots, shoots and seeds (Figures 1–3). Its Fe homeostatic specificity resulted in high tolerance under Fe deficiency and excess heavy metal exposure (Figures 1 and 2). Here, using a genetic approach, a strong bHLH34 allele IDT1 A320V that turns on downstream Fe homeostatic genes was revealed. The production of nutritious, sufficient and safe food is a key objective of sustainable agriculture. In this study, we report not only the mechanistic role of IDT1 in Fe homeostasis signalling, but also the 3-in-1 action of idt1 which can be utilised to mitigate Fe deficiency by Fe-fortification, green manuring of Fe-laden plants and to enhance plants potential to survive under heavy metal toxicity thus affirming it for phytoremediation."
+      }]
+    },
+    {
+      "id": "sec3",
+      "heading": "Methods",
+      "text_chunks": [{
+        "chunk_id": "sec3-c0",
+        "text": "Seeds were surface sterilized and sown on ½ Hoagland medium (pH 5.75) with 1% sucrose and 0.7% agar. Root luminescence was imaged using an IVIS Lumina imaging system (Xenogen, USA). RT-qPCR was performed with Applied Biosystems 7500 real-time PCR system using SYBR Green detection method. Immunoblots were performed using anti-GFP antibody (Roche). Protein was separated on 4–12% NuPAGE gel and quantified using ImageJ software. Absorbance at 535 nm was read on a Synergy H1 plate reader (BioTek). Elemental analysis was conducted by ICP-OES (Perkin-Elmer) and ICP-MS (Agilent 7800). Fluorescence was observed under a confocal microscope (Zeiss LSM780 META). Statistical tests were performed with two-sided student t-test. *P<0.05, **P<0.005."
+      }]
+    }
+  ],
+  "references": [],
+  "figures": [
+    {
+      "fig_id": "fig1",
+      "caption": "Figure 1: Screening and identification of Fe-specific EMS mutant idt1. (a) Luminescence in WT and idt1. (b) IRT1 protein analysis. (e) Fe concentration in seeds, n=3 (5 mg seeds/replicate). The data represent the means ± SD from three independent replicates. Statistical tests: two-sided student t-test. *P<0.05, **P<0.005.",
+      "image_path": "",
+      "mention_spans": [{"source_type": "paragraph", "section_id": "sec1", "chunk_id": "sec1-c0", "start_char": 0, "end_char": 120}]
+    },
+    {
+      "fig_id": "fig2",
+      "caption": "Figure 2: The idt1-1 exhibits the Metina phenotype. (a) Phenotype of seedlings. (b) Fresh shoot weight. (c) Chlorophyll analysis, n=3. Data represent means ± SD. *P<0.05, **P<0.005.",
+      "image_path": "",
+      "mention_spans": [{"source_type": "paragraph", "section_id": "sec1", "chunk_id": "sec1-c0", "start_char": 180, "end_char": 280}]
+    }
+  ],
+  "tables": [],
+  "claims": [],
+  "methods": [
+    {"step": "Seeds were surface sterilized and sown on ½ Hoagland medium (pH 5.75) with 1% sucrose and 0.7% agar.", "tools": [], "parameters": {}, "evidence_spans": [{"source_type": "paragraph", "section_id": "sec3", "chunk_id": "sec3-c0", "start_char": 0, "end_char": 80}]},
+    {"step": "Root luminescence was imaged using an IVIS Lumina imaging system. RT-qPCR was performed with Applied Biosystems 7500 real-time PCR system using SYBR Green.", "tools": ["Imaging", "qPCR"], "parameters": {}, "evidence_spans": [{"source_type": "paragraph", "section_id": "sec3", "chunk_id": "sec3-c0", "start_char": 81, "end_char": 200}]},
+    {"step": "Immunoblots using anti-GFP antibody (Roche). Protein on NuPAGE gel, quantified using ImageJ software.", "tools": ["Immunoblot", "ImageJ/Zen"], "parameters": {}, "evidence_spans": [{"source_type": "paragraph", "section_id": "sec3", "chunk_id": "sec3-c0", "start_char": 201, "end_char": 280}]},
+    {"step": "Elemental analysis by ICP-OES (Perkin-Elmer) and ICP-MS (Agilent 7800). Confocal microscope (Zeiss LSM780 META). Two-sided student t-test.", "tools": ["ICP-OES/MS", "Statistics"], "parameters": {}, "evidence_spans": [{"source_type": "paragraph", "section_id": "sec3", "chunk_id": "sec3-c0", "start_char": 281, "end_char": 380}]}
+  ],
+  "limitations": []
+}

@@ -1,0 +1,69 @@
+{
+  "name": "figureground",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/kill-ports.mjs && next dev -p 3000",
+    "dev:fresh": "rm -rf .next && next dev -p 3000",
+    "kill-ports": "node scripts/kill-ports.mjs",
+    "dev:clean": "node scripts/kill-ports.mjs && rm -rf .next && next dev -p 3000",
+    "dev:up": "docker compose up -d && sleep 3 && echo 'Postgres up. Use: pnpm dev'",
+    "dev:down": "docker compose down",
+    "dev:check": "node scripts/dev-check.mjs",
+    "check:routes": "node scripts/route-check.mjs",
+    "test": "vitest run",
+    "test:smoke": "node scripts/smoke.mjs",
+    "test:all": "pnpm test && pnpm test:smoke",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "build": "next build",
+    "start": "next start",
+    "start:3003": "next start -p 3003",
+    "lint": "next lint",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "node scripts/run-migrate.mjs",
+    "db:push": "drizzle-kit push",
+    "export:video": "node scripts/export-paper-to-video.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.88",
+    "bullmq": "^5.34.5",
+    "drizzle-kit": "^0.28.1",
+    "drizzle-orm": "^0.36.4",
+    "ioredis": "^5.4.1",
+    "next": "14.2.35",
+    "openai": "^6.22.0",
+    "pdf-parse": "^1.1.4",
+    "pdf-to-img": "^5.0.0",
+    "pdfjs-dist": "^5.4.624",
+    "playwright": "^1.58.2",
+    "postgres": "^3.4.5",
+    "pptxgenjs": "^4.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.34.5",
+    "uuid": "^11.0.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^22.10.2",
+    "@types/pdf-parse": "^1.1.4",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/uuid": "^10.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.16.0",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.7.2",
+    "vitest": "^4.0.18"
+  },
+  "pnpm": {
+    "overrides": {
+      "glob": ">=10.5.0",
+      "next": "14.2.35",
+      "eslint-config-next": "14.2.35"
+    }
+  }
+}
